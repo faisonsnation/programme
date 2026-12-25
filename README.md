@@ -8,6 +8,7 @@ Le site [faisonsnation.com](https://www.faisonsnation.com/programme/) affiche la
 
 | Fiche | Version | Date | Sur le site | Historique |
 | --- | --- | --- | --- | --- |
+| [Décider au plus près](fiches/decider-au-plus-pres.md) | 1 | 23 décembre 2026 | [Lire](https://www.faisonsnation.com/programme/decider-au-plus-pres/) | [Toutes les versions](https://github.com/faisonsnation/programme/commits/main/fiches/decider-au-plus-pres.md) |
 | [Apprendre](fiches/apprendre.md) | 1 | 8 novembre 2026 | [Lire](https://www.faisonsnation.com/programme/apprendre/) | [Toutes les versions](https://github.com/faisonsnation/programme/commits/main/fiches/apprendre.md) |
 
 ## Lire et comparer les versions
