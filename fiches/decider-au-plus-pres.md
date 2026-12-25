@@ -2,7 +2,7 @@
 
 Version 1 du 23 décembre 2026 · [Lire sur faisonsnation.com](https://www.faisonsnation.com/programme/decider-au-plus-pres/) · [Toutes les versions de cette fiche](https://github.com/faisonsnation/programme/commits/main/fiches/decider-au-plus-pres.md)
 
-> Chaque commune garde son maire et peut changer d'intercommunalité, celle qui économise garde le gain, et l'État contrôle sans décider à la place des élus.
+> La commune décide. L'intercommunalité produit. L'État contrôle sans gérer. Et vous voyez, en une page, ce que coûte chaque service de votre commune.
 
 Une intercommunalité qui soutient les communes au lieu de les remplacer.
 
