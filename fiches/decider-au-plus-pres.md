@@ -259,7 +259,7 @@ Une commune qui dépense moins ne perd pas de dotation, l'argent des impôts loc
 
 ## L'État garant, sans parti pris
 
-*Pour : élus locaux, habitants*
+*Pour : élus locaux, agents territoriaux*
 
 L'État fixe les règles et place dans chaque intercommunalité des représentants qui étudient, mesurent et contrôlent, sans jamais décider à la place des élus.
 
@@ -344,7 +344,7 @@ Chaque commune et chaque intercommunalité gère ses agents, mais ne crée un po
 
 ## Un service rendu mesuré et reconnu
 
-*Pour : agents territoriaux, habitants*
+*Pour : agents territoriaux, élus locaux, habitants*
 
 Le travail des agents se mesure au service rendu aux habitants, et pas seulement aux heures ; il est mieux reconnu, et la prévention passe en premier contre l'absentéisme.
 
