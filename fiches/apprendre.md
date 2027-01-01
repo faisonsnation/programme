@@ -1,6 +1,6 @@
-# Apprendre — version 1
+# Apprendre — version 1.03
 
-Version 1 du 8 novembre 2026 · [Lire sur faisonsnation.com](https://www.faisonsnation.com/programme/apprendre/) · [Toutes les versions de cette fiche](https://github.com/faisonsnation/programme/commits/main/fiches/apprendre.md)
+Version 1.03 du 1er janvier 2027 · [Lire sur faisonsnation.com](https://www.faisonsnation.com/programme/apprendre/) · [Toutes les versions de cette fiche](https://github.com/faisonsnation/programme/commits/main/fiches/apprendre.md)
 
 > Plus de brevet ni de bac, une place garantie pour chacun en Haute école, 20 à 30 % d’élèves défavorisés par classe : l’école qui rassemble au lieu de trier.
 
@@ -217,7 +217,7 @@ Chaque établissement public autonome choisit ses moyens, son organisation et se
 
 ### Statut et direction
 
-- Chaque établissement, sur un ou plusieurs sites, devient un établissement public autonome, avec un conseil d'administration qui réunit les personnels, les parents, la collectivité et des personnalités extérieures.
+- Chaque établissement, sur un ou plusieurs sites, devient un établissement public autonome, avec un conseil d'administration qui réunit les personnels, les parents, des délégués d'élèves, la collectivité et des personnalités extérieures.
 - Chaque Première école, École commune et Haute école a un directeur, qui obtient une qualification « direction » avant sa prise de poste ou dans l'année qui suit.
   Il recrute les enseignants et les intervenants extérieurs de son choix.
 - Les tâches administratives sont mutualisées, pour décharger les directions.
@@ -235,6 +235,12 @@ Chaque établissement public autonome choisit ses moyens, son organisation et se
 - L'État publie des recommandations non contraignantes, fondées sur des comparaisons internationales et des études (par exemple sur l'usage des écrans et la lecture), ainsi qu'un catalogue de programmes éprouvés (gestion de classe, compétences socio-émotionnelles, tutorat), avec la qualification qu'ils exigent.
   L'établissement choisit librement, dans ce catalogue ou ailleurs.
   Un nouveau programme est expérimenté et évalué avant d'être généralisé.
+
+### Équipements sportifs ouverts après les cours
+
+- Les établissements sont encouragés à laisser leurs équipements sportifs extérieurs en accès libre une fois la journée de cours terminée.
+  Le directeur de l'établissement en décide librement.
+- Si un équipement est endommagé pendant cette ouverture, l'État paie la remise en état.
 
 ### Continuité des cours
 
@@ -315,8 +321,10 @@ Des enseignants formés en classe pour faire grandir chaque élève, certifiés 
 
 ### Entendre les élèves
 
-- **Délégués** : chaque classe de l'École commune a deux délégués d'élèves, tirés au sort pour l'année ; un élève peut refuser ou démissionner, et il est alors procédé à un nouveau tirage.
-  Un représentant des délégués siège au conseil d'administration avec voix consultative, et l'établissement répond publiquement à ses questions.
+- **Délégués** : chaque classe de l'École commune a deux délégués d'élèves, tirés au sort pour l'année.
+  Le tirage au sort donne sa chance à chacun, y compris aux plus discrets, là où l'élection tourne souvent au concours de popularité.
+  Un élève peut refuser ou démissionner, et il est alors procédé à un nouveau tirage.
+- **Au conseil d'administration** : des délégués, choisis par les délégués eux-mêmes, y représentent les élèves avec voix consultative, et l'établissement répond publiquement à leurs questions.
 - **Exercice de la démocratie** : un enseignement est proposé aux délégués et ouvert aux volontaires, toujours par un intervenant extérieur à l'établissement.
 - **Consultation** : chaque année, une consultation anonyme des élèves est réalisée et publiée.
 
@@ -371,8 +379,12 @@ Chaque établissement et chaque organisme public rend des comptes : gouvernance 
 - **Gouvernance** : un cadre national contrôlé, que chaque établissement décline : représentation des parties prenantes, aucune appropriation par quelques personnes, aucun conflit d'intérêts, sur le modèle des règles de transparence de la vie publique.
   Il encadre aussi les exclusions en cours d'année, la Haute école (mode dégradé, égalité des examens, réattribution des places) et les financements qui ne viennent pas de l'État.
 - **Évaluation** : une agence indépendante évalue chaque établissement tous les trois ans, sur des critères objectifs de performance des élèves, et publie ses rapports.
-- **Méthodes** : un organisme distinct publie le catalogue de programmes éprouvés, analyse les études sur l'enseignement, teste des méthodes et compare la France aux autres pays.
-  Il conçoit et teste, mais ne contrôle pas.
+- **Méthodes et contenus** : un organisme distinct, sous la tutelle de l'État, décide des matières et fait évoluer les méthodes et les contenus enseignés, par exemple face à l'émergence de l'IA générative.
+  Il publie le catalogue de programmes éprouvés, analyse les études sur l'enseignement, teste des méthodes et compare la France aux autres pays.
+  Il conçoit, teste et décide des contenus, mais ne contrôle pas les établissements.
+- **Anticipation** : l'organisme qui reprendra les missions de la DEPP, chargée de la statistique publique, éclaire les décisions sur les effectifs, par exemple quand le nombre d'élèves baisse, et sur le recrutement (recruter, réaffecter ou réduire les effectifs).
+  Le nombre de places par filière en Haute école relève aussi de lui.
+  Aucun organisme supplémentaire n'est créé pour cela.
 - **Pénalité** : un établissement dont les classes sortent de la fourchette de 20 à 30 %, au-dessous comme au-dessus, voit ses ressources réduites et la liberté de son directeur restreinte, jusqu'à une tutelle du rectorat.
   Seuls les écarts dont il est responsable comptent (composition des classes, renvois) ; les écarts dus à la carte relèvent du rectorat, qui en répond publiquement.
 - **Transparence** : chaque établissement publie en données ouvertes sa composition sociale, ses résultats aux épreuves (avec leur valeur ajoutée compte tenu des élèves accueillis, et l'écart entre filles et garçons), son taux d'heures non assurées, ses renvois et dérogations (anonymisés) et son budget.
@@ -382,9 +394,9 @@ Chaque établissement et chaque organisme public rend des comptes : gouvernance 
 - **Le rectorat** affecte les élèves à 3 et à 8 ans, dessine la carte de la Première école, regroupe les sites de l'École commune et définit ses cohortes, publie le calcul des territoires « mixité impossible », fixe le niveau minimal de savoir-être de chaque établissement, gère le vivier d'enseignants volants et exerce les tutelles.
 - **L'établissement** compose ses classes, répartit ses élèves entre ses sites, fixe le temps scolaire de chaque cohorte et se dote d'un conseil d'administration ; seule sa direction connaît le statut « défavorisé » de chaque élève, sans la valeur de son indice.
 - **La plateforme nationale** affecte les candidats en Haute école, selon leurs cinq choix et les classements des établissements.
-- **L'État** fixe et contrôle le cadre de gouvernance, fixe le minimum et le maximum du temps scolaire, calcule l'indicateur de débouchés qui module les droits d'inscription et peut faire créer des voies réservées aux bus scolaires.
-- **La statistique publique** (DEPP et INSEE) calcule l'indice d'origine sociale.
-- **Une autorité indépendante** conçoit et corrige les épreuves nationales ; **une agence d'évaluation indépendante** évalue les établissements ; **un organisme chargé des méthodes d'enseignement** publie le catalogue de programmes éprouvés.
+- **L'État** fixe et contrôle le cadre de gouvernance, fixe le minimum et le maximum du temps scolaire, calcule l'indicateur de débouchés qui module les droits d'inscription, exerce la tutelle de l'organisme chargé des méthodes et des contenus, et peut faire créer des voies réservées aux bus scolaires.
+- **La statistique publique** (DEPP et INSEE) calcule l'indice d'origine sociale ; **l'organisme qui reprendra les missions de la DEPP** éclaire les décisions sur les effectifs et le recrutement.
+- **Une autorité indépendante** conçoit et corrige les épreuves nationales ; **une agence d'évaluation indépendante** évalue les établissements ; **un organisme chargé des méthodes et des contenus** décide des matières et publie le catalogue de programmes éprouvés.
 
 Trois principes guident l'organisation des organismes publics de l'enseignement, dont le détail reste à définir :
 
