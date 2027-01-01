@@ -1,6 +1,6 @@
-# Décider au plus près — version 1
+# Décider au plus près — version 1.01
 
-Version 1 du 23 décembre 2026 · [Lire sur faisonsnation.com](https://www.faisonsnation.com/programme/decider-au-plus-pres/) · [Toutes les versions de cette fiche](https://github.com/faisonsnation/programme/commits/main/fiches/decider-au-plus-pres.md)
+Version 1.01 du 1er janvier 2027 · [Lire sur faisonsnation.com](https://www.faisonsnation.com/programme/decider-au-plus-pres/) · [Toutes les versions de cette fiche](https://github.com/faisonsnation/programme/commits/main/fiches/decider-au-plus-pres.md)
 
 > La commune décide. L'intercommunalité produit. L'État contrôle sans gérer. Et vous voyez, en une page, ce que coûte chaque service de votre commune.
 
